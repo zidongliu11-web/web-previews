@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>温哥华成隆装修 Blooming Construction | 大温翻新 30 秒估价 (2026 预览版)</title>
+<style>
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:"PingFang SC",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; background:#FAF8F5; color:#0F172A; line-height:1.6; }
+  .nav { max-width:1100px; margin:0 auto; padding:15px 20px; display:flex; justify-content:space-between; align-items:center; gap:12px; background:#fff; border-bottom:1px solid #E2E8F0; }
+  .brand { font-size:20px; font-weight:900; }
+  .brand span { color:#B45309; }
+  .tel { background:#B45309; color:#fff; text-decoration:none; padding:8px 16px; border-radius:999px; font-weight:700; font-size:14px; white-space:nowrap; }
+  .wrap { max-width:1100px; margin:0 auto; padding:40px 20px 60px; display:grid; grid-template-columns:1.05fr 0.95fr; gap:32px; align-items:start; }
+  @media(max-width:860px){ .wrap { grid-template-columns:1fr; } }
+  .badge { display:inline-block; background:#B4530918; color:#B45309; font-size:13px; font-weight:700; padding:6px 14px; border-radius:999px; margin-bottom:14px; }
+  h1 { font-size:clamp(28px,4vw,43px); font-weight:900; line-height:1.18; margin-bottom:14px; }
+  .lead { color:#475569; font-size:15px; margin-bottom:22px; }
+  .cards { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+  .c { background:#fff; border:1px solid #E2E8F0; border-radius:14px; padding:14px; }
+  .c b { display:block; font-size:15px; color:#B45309; margin-bottom:2px; }
+  .c span { font-size:12px; color:#64748B; }
+  .calc { background:#fff; border:1px solid #E2E8F0; border-radius:20px; padding:24px; box-shadow:0 20px 45px rgba(15,23,42,0.08); }
+  .calc h2 { font-size:20px; font-weight:800; margin-bottom:6px; }
+  label { display:block; font-size:13px; font-weight:700; margin:12px 0 5px; color:#334155; }
+  select, input { width:100%; padding:10px 12px; border:1px solid #CBD5E1; border-radius:10px; font-size:14px; background:#fff; }
+  .out { margin-top:18px; background:#0F172A; color:#fff; border-radius:16px; padding:18px; }
+  .out .n { font-size:30px; font-weight:900; color:#FBBF24; margin:4px 0; }
+  .out .s { font-size:12px; color:#CBD5E1; }
+  .cta { display:block; text-align:center; margin-top:14px; background:#B45309; color:#fff; text-decoration:none; padding:13px; border-radius:12px; font-weight:800; font-size:15px; }
+</style>
+</head>
+<body>
+
+<div style="background:#0F172A;color:#E2E8F0;font-size:13px;padding:10px 16px;text-align:center;border-bottom:1px solid rgba(255,255,255,0.12);line-height:1.5;">
+  <span style="background:#F59E0B;color:#111827;font-weight:700;padding:2px 8px;border-radius:999px;margin-right:8px;">专属改版预览</span>
+  本页面为林深工作室为贵司免费制作的 2026 移动端高转化改版样板（非贵司当前正式站），满意可 ¥599 打包带走全套源码并协助上线 · 联系 <a href="mailto:zid.liu11@gmail.com" style="color:#38BDF8;text-decoration:underline;">zid.liu11@gmail.com</a>
+</div>
+
+<div class="nav">
+  <div class="brand">成隆装修 <span>Blooming Construction</span></div>
+  <a class="tel" href="tel:7782510083">📞 778-251-0083</a>
+</div>
+<main class="wrap">
+  <div>
+    <div class="badge">列治文 / 温哥华 / 本拿比 / 西温 · Design & Build 一站式翻新</div>
+    <h1>大温住宅与商业空间 Design & Build，30 秒测算翻新预算</h1>
+    <p class="lead">专注大温哥华独立屋整装、厨房卫浴升级、公寓改造与商业店铺装修。针对微信与手机访客优化的首屏估价页，让屋主 30 秒拿到透明预算并一键预约免费现场勘测。</p>
+    <div class="cards"><div class="c"><b>🏠 独立屋与公寓整装</b><span>结构改造、地板油漆、灯光一体化设计</span></div><div class="c"><b>🛁 厨卫定制升级</b><span>石英石台面、定制橱柜与合规水电防水</span></div><div class="c"><b>🏢 商业空间装修</b><span>诊所、餐厅、办公室审批与施工落地</span></div><div class="c"><b>📋 持牌透明报价</b><span>明晰工期节点，杜绝隐形加价</span></div></div>
+  </div>
+  <section class="calc">
+    <h2>大温哥华翻新 30 秒在线估价器</h2>
+    
+    <label>翻新项目类型</label>
+    <select id="t"><option value="bath">卫生间现代化翻新</option><option value="kit" selected>厨房全案升级（橱柜+台面+水电）</option><option value="condo">公寓整屋焕新（地板+油漆+灯具）</option><option value="house">独立屋整装 / 地下室改造</option><option value="comm">商业店铺 / 办公室装修</option></select>
+    <label>选材与设计标准</label>
+    <select id="tier"><option value="1">实用出租级</option><option value="1.35" selected>品质自住级（Design & Build 推荐）</option><option value="1.85">西温/温西高端定制级</option></select>
+    <label>预估面积 (sq.ft)：<span id="sqV" style="color:#B45309;">600</span> sqft</label>
+    <input id="sq" type="range" min="100" max="3000" step="50" value="600" style="padding:0;border:none;" />
+    
+    <div class="out">
+      <div style="font-size:12px;color:#94A3B8;" id="oLbl">参考预估（CAD）</div>
+      <div class="n" id="oVal">-</div>
+      <div class="s" id="oSub">-</div>
+    </div>
+    <a class="cta" id="ctaBtn" href="#">一键发送估价单 · 预约成隆免费量房 →</a>
+  </section>
+</main>
+<script>
+    const R={bath:[120,160,'2–3 周','卫生间翻新',9500],kit:[105,145,'3–5 周','厨房全案升级',16000],condo:[48,68,'3–5 周','公寓整屋焕新',18000],house:[58,82,'6–10 周','独立屋/地下室翻新',28000],comm:[75,115,'4–8 周','商业空间装修',22000]};
+    function u(){
+      const t=document.getElementById('t').value, tr=+document.getElementById('tier').value, s=+document.getElementById('sq').value;
+      document.getElementById('sqV').textContent=s;
+      const [loR,hiR,dur,lbl,minB]=R[t];
+      const lo=Math.max(minB,Math.round(s*loR*tr/100)*100), hi=Math.round(Math.max(minB*1.28,s*hiR*tr)/100)*100;
+      document.getElementById('oVal').textContent=`$${lo.toLocaleString()} – $${hi.toLocaleString()} CAD`;
+      document.getElementById('oSub').textContent=`预计工期：${dur} · 最终以成隆顾问免费上门实测为准`;
+      const b=encodeURIComponent(`您好成隆装修团队，我在线测算了【${lbl}】（约 ${s} sqft，参考区间 $${lo.toLocaleString()}–$${hi.toLocaleString()} CAD），希望预约免费上门量房报价。我的联系方式：`);
+      document.getElementById('ctaBtn').href=`mailto:bloomingtong88@gmail.com?subject=${encodeURIComponent('大温装修预约报价 - '+lbl)}&body=${b}`;
+    }
+    ['t','tier','sq'].forEach(i=>document.getElementById(i).addEventListener('input',u)); u();
+    </script>
+</body></html>
