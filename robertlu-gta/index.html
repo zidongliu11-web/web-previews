@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Robert Lu | 多伦多华人地产专家 · 2026 买房月供与过户税计算器 (预览版)</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:"PingFang SC",-apple-system,sans-serif;background:#FAF8F5;color:#1C1917;line-height:1.6;}
+.nav{max-width:1100px;margin:0 auto;padding:15px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;background:#fff;border-bottom:1px solid #E7E5E4;}
+.brand{font-size:20px;font-weight:900;} .brand span{color:#991B1B;}
+.tel{background:#991B1B;color:#fff;text-decoration:none;padding:8px 16px;border-radius:999px;font-weight:700;font-size:14px;white-space:nowrap;}
+.wrap{max-width:1100px;margin:0 auto;padding:40px 20px 60px;display:grid;grid-template-columns:1.05fr 0.95fr;gap:32px;align-items:start;}
+@media(max-width:860px){.wrap{grid-template-columns:1fr;}}
+.badge{display:inline-block;background:#991B1B18;color:#991B1B;font-size:13px;font-weight:700;padding:6px 14px;border-radius:999px;margin-bottom:14px;}
+h1{font-size:clamp(28px,4vw,42px);font-weight:900;line-height:1.18;margin-bottom:14px;}
+.lead{color:#57534E;font-size:15px;margin-bottom:22px;}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.c{background:#fff;border:1px solid #E7E5E4;border-radius:14px;padding:14px;}
+.c b{display:block;font-size:15px;color:#991B1B;} .c span{font-size:12px;color:#78716C;}
+.calc{background:#fff;border:1px solid #E7E5E4;border-radius:20px;padding:24px;box-shadow:0 20px 45px rgba(28,25,23,0.08);}
+label{display:block;font-size:13px;font-weight:700;margin:12px 0 5px;color:#44403C;}
+select,input{width:100%;padding:10px 12px;border:1px solid #D6D3D1;border-radius:10px;font-size:14px;background:#fff;}
+.out{margin-top:18px;background:#1C1917;color:#fff;border-radius:16px;padding:18px;display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.out b{display:block;font-size:24px;color:#FBBF24;} .out span{font-size:11px;color:#A8A29E;}
+.cta{display:block;text-align:center;margin-top:14px;background:#991B1B;color:#fff;text-decoration:none;padding:13px;border-radius:12px;font-weight:800;font-size:15px;}
+</style></head><body>
+<div style="background:#0F172A;color:#E2E8F0;font-size:13px;padding:10px 16px;text-align:center;border-bottom:1px solid rgba(255,255,255,0.12);line-height:1.5;">
+  <span style="background:#F59E0B;color:#111827;font-weight:700;padding:2px 8px;border-radius:999px;margin-right:8px;">专属经纪人主页预览</span>
+  本页面为林深工作室为您免费制作的 2026 个人地产主页+买房月供土地税计算器样板（非正式站），满意可 ¥599 买断源码并帮您上线 · 联系 <a href="mailto:zid.liu11@gmail.com" style="color:#38BDF8;text-decoration:underline;">zid.liu11@gmail.com</a>
+</div>
+
+<div class="nav"><div class="brand">Robert Lu <span>大鹏地产 · 约克区专家</span></div><a class="tel" href="tel:4164534608">📞 416-453-4608</a></div>
+<main class="wrap">
+<div>
+  <div class="badge">万锦 / 列治文山 / 多伦多 · 约克区卖方 Listing 专家 · 高价快售</div>
+  <h1>多伦多买卖置业与免费估价，30 秒算清首付、月供与过户税</h1>
+  <p class="lead">专属个人微信转发名片与高转化获客主页：买家/卖家在手机打开即可 30 秒拉出最新利率月供与过户税预算，一键预约 Robert Lu 免费房屋估价与学区/投资房分析。</p>
+  <div class="cards">
+    <div class="c"><b>🏠 精准买卖定位</b><span>约克区卖方 Listing 专家 · 高价快售</span></div>
+    <div class="c"><b>📊 免费市场估价 CMA</b><span>结合近 90 天同小区真实成交数据</span></div>
+    <div class="c"><b>🔑 暗盘与楼花优先通道</b><span>第一时间获取高性价比房源</span></div>
+    <div class="c"><b>🤝 全程中文一对一护航</b><span>看房、谈判、验房、交接无忧</span></div>
+  </div>
+</div>
+<section class="calc">
+  <h2 style="font-size:20px;font-weight:800;margin-bottom:6px;">2026 多伦多买房月供 & 过户税计算器</h2>
+  <label>目标房价：<span id="pV" style="color:#991B1B;">$1,200,000</span> CAD</label>
+  <input id="price" type="range" min="450000" max="4000000" step="50000" value="1200000" style="padding:0;border:none;" />
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+    <div><label>首付比例</label><select id="dp"><option value="0.2" selected>20%（常规首付）</option><option value="0.25">25%</option><option value="0.35">35%（新移民/投资）</option></select></div>
+    <div><label>参考年利率 (%)</label><select id="rate"><option value="3.99">3.99%</option><option value="4.39" selected>4.39%（主流参考）</option><option value="4.89">4.89%</option></select></div>
+  </div>
+  <label>我的核心需求</label>
+  <select id="need"><option selected>预约买房选区与暗盘推荐</option><option>申请免费卖房估价（CMA 报告）</option><option>投资房现金流与翻新回报评估</option></select>
+  <div class="out">
+    <div><span>预估月供（25年按揭）</span><b id="mOut">$5,260/月</b></div>
+    <div><span>安省/多伦多土地转让税参考</span><b id="tOut">$20,475</b></div>
+  </div>
+  <a class="cta" id="ctaBtn" href="#">一键发预算给 Robert Lu 免费定制方案 →</a>
+</section>
+</main>
+<script>
+function u(){
+  const price=+document.getElementById('price').value, dp=+document.getElementById('dp').value, ann=+document.getElementById('rate').value/100;
+  document.getElementById('pV').textContent='$'+price.toLocaleString();
+  const loan=price*(1-dp), r=ann/12, n=300;
+  const pmt=Math.round(loan*(r*Math.pow(1+r,n))/(Math.pow(1+r,n)-1));
+  const ltt = price<=55000?price*0.005 : price<=250000?275+(price-55000)*0.01 : price<=400000?2225+(price-250000)*0.015 : price<=2000000?4475+(price-400000)*0.02 : 36475+(price-2000000)*0.025;
+  document.getElementById('mOut').textContent='$'+pmt.toLocaleString()+'/月';
+  document.getElementById('tOut').textContent='$'+Math.round(ltt).toLocaleString();
+  const nd=document.getElementById('need').value;
+  const body=encodeURIComponent(`您好 Robert Lu，我在线试算了 $${price.toLocaleString()} CAD 预算（首付 ${Math.round(dp*100)}%，月供约 $${pmt}/月），核心需求是【${nd}】，想进一步微信/电话沟通。我的联系方式：`);
+  document.getElementById('ctaBtn').href=`mailto:robertlu888@gmail.com?subject=${encodeURIComponent('多伦多地产咨询 - '+nd)}&body=${body}`;
+}
+['price','dp','rate','need'].forEach(i=>document.getElementById(i).addEventListener('input',u)); u();
+</script></body></html>
