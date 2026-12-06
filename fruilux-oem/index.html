@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Ningbo Wealth / Fruilux | OEM Portable LED Spec & FOB Quote Configurator</title>
+<style>
+  :root { --bg:#0F172A; --card:#1E293B; --ink:#F8FAFC; --muted:#94A3B8; --amber:#F59E0B; --line:#334155; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif; background:var(--bg); color:var(--ink); line-height:1.6; }
+  .nav { max-width:1100px; margin:0 auto; padding:16px 20px; display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--line); }
+  .brand { font-size:20px; font-weight:900; }
+  .brand span { color:var(--amber); }
+  .wrap { max-width:1100px; margin:0 auto; padding:40px 20px 60px; display:grid; grid-template-columns:1fr 1.05fr; gap:32px; }
+  @media(max-width:860px){ .wrap { grid-template-columns:1fr; } }
+  h1 { font-size:clamp(28px,4vw,42px); font-weight:900; line-height:1.15; margin:12px 0 14px; }
+  .lead { color:var(--muted); font-size:15px; margin-bottom:20px; }
+  .calc { background:var(--card); border:1px solid var(--line); border-radius:20px; padding:24px; }
+  label { display:block; font-size:12px; font-weight:700; color:#CBD5E1; margin:12px 0 5px; }
+  select { width:100%; padding:10px 12px; border-radius:10px; border:1px solid #475569; background:#0F172A; color:#F8FAFC; font-size:14px; }
+  .out { margin-top:18px; background:#0F172A; border:1px solid rgba(245,158,11,0.45); border-radius:14px; padding:18px; display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
+  .out b { display:block; font-size:22px; color:var(--amber); }
+  .out span { font-size:11px; color:var(--muted); }
+  .cta { display:block; text-align:center; margin-top:14px; background:var(--amber); color:#111827; text-decoration:none; padding:13px; border-radius:12px; font-weight:900; font-size:15px; }
+</style>
+</head>
+<body>
+
+<div style="background:#0B1120;color:#E2E8F0;font-size:13px;padding:10px 16px;text-align:center;border-bottom:1px solid rgba(255,255,255,0.12);line-height:1.5;">
+  <span style="background:#10B981;color:#052E16;font-weight:700;padding:2px 8px;border-radius:999px;margin-right:8px;">Interactive Redesign Preview</span>
+  Unofficial B2B Quote Configurator preview built for your review by LinShen Studio (¥699 turnkey source delivery & integration) · Contact: <a href="mailto:zid.liu11@gmail.com" style="color:#38BDF8;text-decoration:underline;">zid.liu11@gmail.com</a>
+</div>
+
+<div class="nav">
+  <div class="brand">FRUILUX <span>NINGBO WEALTH OEM/ODM</span></div>
+  <div style="font-size:13px;color:#CBD5E1;">📞 +86-18888663100 · yazmin@vip.163.com</div>
+</div>
+<main class="wrap">
+  <div>
+    <div style="display:inline-block;background:rgba(245,158,11,0.16);color:#FCD34D;padding:6px 14px;border-radius:999px;font-size:12px;font-weight:700;">Portable LED Factory · Ningbo, China</div>
+    <h1>Instant OEM/ODM Portable LED Spec & FOB Ningbo Configurator</h1>
+    <p class="lead">Built to help overseas importers & Amazon/retail buyers pick Work Lights, Camping Lights, Headlamps, and Solar Sensor Lights with exact lumen/battery specs and send structured RFQs straight to your sales director.</p>
+    <ul style="list-style:none;display:grid;gap:10px;color:#CBD5E1;font-size:14px;">
+      <li>✓ Full product coverage: Flashlight, Camping Light, Headlamp, Work Light & Solar Garden Light</li>
+      <li>✓ Custom Logo Silkscreen, Color Box OEM & CE/RoHS/FCC export compliance</li>
+      <li>✓ Instant spec summary pre-filled into RFQ email for faster sales follow-up</li>
+    </ul>
+  </div>
+  <section class="calc">
+    <h2 style="font-size:20px;font-weight:800;margin-bottom:6px;">Configure Your OEM/ODM Spec</h2>
+    <label>Product Category</label>
+    <select id="prod">
+      <option value="work">Rechargeable Magnetic LED Work Light</option>
+      <option value="camp">Outdoor Portable Camping Lantern</option>
+      <option value="head">IPX4 Sensor LED Headlamp</option>
+      <option value="solar">Solar Motion Sensor Wall Light</option>
+    </select>
+    <label>Brightness & Battery Tier</label>
+    <select id="spec">
+      <option value="1.0">Standard (300–500 lm · 1200–1800 mAh)</option>
+      <option value="1.35" selected>Pro Outdoor (800–1200 lm · 2600–4000 mAh · Type-C)</option>
+      <option value="1.75">Heavy Duty (2000+ lm · 5000 mAh Powerbank)</option>
+    </select>
+    <label>Branding & Packaging</label>
+    <select id="oem">
+      <option value="1.0">Neutral White Box</option>
+      <option value="1.08" selected>Custom Logo Laser + Retail Color Box</option>
+      <option value="1.18">Custom Mold Color + Retail Display Box</option>
+    </select>
+    <label>MOQ Order Tier</label>
+    <select id="qty">
+      <option value="500">500 pcs (Pilot Order)</option>
+      <option value="1000" selected>1,000 pcs (Standard OEM)</option>
+      <option value="3000">3,000 pcs (Container Mix)</option>
+      <option value="5000">5,000+ pcs (Distributor Tier)</option>
+    </select>
+    <div class="out">
+      <div><span>Ref. FOB Ningbo</span><b id="unitOut">$5.18</b></div>
+      <div><span>Est. Order Value</span><b id="totOut">$5,180</b></div>
+      <div><span>Sample Lead Time</span><b>5–7 Days</b></div>
+    </div>
+    <a class="cta" id="rfqBtn" href="mailto:yazmin@vip.163.com">Send OEM Spec & Request Exact Quotation →</a>
+  </section>
+</main>
+<script>
+const BASE = { work: 4.2, camp: 3.8, head: 2.6, solar: 3.4 };
+const DISC = { 500: 1.15, 1000: 1.0, 3000: 0.88, 5000: 0.81 };
+function upd() {
+  const p = document.getElementById('prod').value;
+  const s = parseFloat(document.getElementById('spec').value);
+  const o = parseFloat(document.getElementById('oem').value);
+  const q = parseInt(document.getElementById('qty').value, 10);
+  const u = +(BASE[p] * s * o * DISC[q]).toFixed(2);
+  document.getElementById('unitOut').textContent = `$${u.toFixed(2)}`;
+  document.getElementById('totOut').textContent = `$${Math.round(u*q).toLocaleString('en-US')}`;
+  const prodTxt = document.getElementById('prod').selectedOptions[0].text;
+  const specTxt = document.getElementById('spec').selectedOptions[0].text;
+  const body = encodeURIComponent(`Dear Yazmin / Ningbo Wealth Team,
+
+I would like an official OEM quotation for:
+- Product: ${prodTxt}
+- Spec: ${specTxt}
+- Quantity: ${q} pcs
+
+Please share your best FOB Ningbo pricing and catalog.
+Best regards,`);
+  document.getElementById('rfqBtn').href = `mailto:yazmin@vip.163.com?subject=${encodeURIComponent('OEM RFQ: ' + prodTxt + ' (' + q + ' pcs)')}&body=${body}`;
+}
+['prod','spec','oem','qty'].forEach(id => document.getElementById(id).addEventListener('change', upd));
+upd();
+</script>
+</body></html>

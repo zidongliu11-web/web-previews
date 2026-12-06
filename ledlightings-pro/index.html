@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>LEAT / Ningbo LED Lighting | Commercial Project Lighting Estimator (Preview)</title>
+<style>
+  :root { --bg:#F8FAFC; --ink:#0F172A; --blue:#0284C7; --muted:#475569; --line:#E2E8F0; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif; background:var(--bg); color:var(--ink); line-height:1.6; }
+  .nav { max-width:1100px; margin:0 auto; padding:16px 20px; display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--line); background:#fff; }
+  .brand { font-size:20px; font-weight:900; }
+  .brand span { color:var(--blue); }
+  .wrap { max-width:1100px; margin:0 auto; padding:40px 20px 60px; display:grid; grid-template-columns:1fr 1.05fr; gap:32px; }
+  @media(max-width:860px){ .wrap { grid-template-columns:1fr; } }
+  h1 { font-size:clamp(28px,4vw,42px); font-weight:900; line-height:1.15; margin:12px 0 14px; }
+  .lead { color:var(--muted); font-size:15px; margin-bottom:20px; }
+  .calc { background:#fff; border:1px solid var(--line); border-radius:20px; padding:24px; box-shadow:0 20px 45px rgba(15,23,42,0.08); }
+  label { display:block; font-size:12px; font-weight:700; color:#334155; margin:12px 0 5px; }
+  select, input { width:100%; padding:10px 12px; border-radius:10px; border:1px solid #CBD5E1; font-size:14px; background:#fff; }
+  .out { margin-top:18px; background:#0F172A; color:#fff; border-radius:14px; padding:18px; display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
+  .out b { display:block; font-size:22px; color:#38BDF8; }
+  .out span { font-size:11px; color:#94A3B8; }
+  .cta { display:block; text-align:center; margin-top:14px; background:var(--blue); color:#fff; text-decoration:none; padding:13px; border-radius:12px; font-weight:800; font-size:15px; }
+</style>
+</head>
+<body>
+
+<div style="background:#0B1120;color:#E2E8F0;font-size:13px;padding:10px 16px;text-align:center;border-bottom:1px solid rgba(255,255,255,0.12);line-height:1.5;">
+  <span style="background:#10B981;color:#052E16;font-weight:700;padding:2px 8px;border-radius:999px;margin-right:8px;">Interactive Redesign Preview</span>
+  Unofficial B2B Quote Configurator preview built for your review by LinShen Studio (¥699 turnkey source delivery & integration) · Contact: <a href="mailto:zid.liu11@gmail.com" style="color:#38BDF8;text-decoration:underline;">zid.liu11@gmail.com</a>
+</div>
+
+<div class="nav">
+  <div class="brand">LEAT <span>LED LIGHTING FACTORY · NINGBO</span></div>
+  <div style="font-size:13px;color:#475569;">📞 +86-574-87667426 · info@ledlightings.cn</div>
+</div>
+<main class="wrap">
+  <div>
+    <div style="display:inline-block;background:#E0F2FE;color:#0369A1;padding:6px 14px;border-radius:999px;font-size:12px;font-weight:700;">Commercial & Architectural LED · Direct Export</div>
+    <h1>Commercial LED Project Spec & Instant FOB Budget Estimator</h1>
+    <p class="lead">Give international lighting contractors & wholesalers an instant way to configure Spotlights, Downlights, Floodlights, wattage, CCT, and project quantities — boosting direct factory RFQ conversion on mobile and desktop.</p>
+  </div>
+  <section class="calc">
+    <h2 style="font-size:20px;font-weight:800;margin-bottom:6px;">Project Fixture Estimator</h2>
+    <label>Fixture Series</label>
+    <select id="fix">
+      <option value="down">Commercial LED Downlight (Anti-Glare CRI90+)</option>
+      <option value="spot">Architectural Track / Recessed Spotlight</option>
+      <option value="flood">IP66 Outdoor LED Floodlight</option>
+      <option value="highbay">Industrial UFO High-Bay Light</option>
+    </select>
+    <label>Power Rating</label>
+    <select id="watt">
+      <option value="1.0">10W – 20W</option>
+      <option value="1.45" selected>30W – 50W</option>
+      <option value="2.3">100W – 150W</option>
+      <option value="3.1">200W+</option>
+    </select>
+    <label>Color Temp (CCT) & Dimming</label>
+    <select id="cct">
+      <option value="1.0">3000K / 4000K / 5000K Non-Dimmable</option>
+      <option value="1.16" selected>Triac / 0–10V Dimmable</option>
+      <option value="1.28">DALI-2 Smart Commercial Driver</option>
+    </select>
+    <label>Project Quantity (pcs)</label>
+    <input id="qty" type="number" value="500" min="50" step="50" />
+    <div class="out">
+      <div><span>Ref. FOB Unit</span><b id="uOut">$9.25</b></div>
+      <div><span>Est. Project FOB</span><b id="tOut">$4,625</b></div>
+      <div><span>Warranty Tier</span><b>5 Years</b></div>
+    </div>
+    <a class="cta" id="rfqBtn" href="mailto:info@ledlightings.cn">Request Official IES File & Factory Quote →</a>
+  </section>
+</main>
+<script>
+const BASE = { down: 5.5, spot: 6.4, flood: 9.8, highbay: 14.5 };
+function upd() {
+  const f = document.getElementById('fix').value;
+  const w = parseFloat(document.getElementById('watt').value);
+  const c = parseFloat(document.getElementById('cct').value);
+  const q = Math.max(50, parseInt(document.getElementById('qty').value, 10)||500);
+  const disc = q >= 2000 ? 0.84 : (q >= 500 ? 0.92 : 1.05);
+  const u = +(BASE[f] * w * c * disc).toFixed(2);
+  document.getElementById('uOut').textContent = `$${u.toFixed(2)}`;
+  document.getElementById('tOut').textContent = `$${Math.round(u*q).toLocaleString('en-US')}`;
+  const fTxt = document.getElementById('fix').selectedOptions[0].text;
+  const wTxt = document.getElementById('watt').selectedOptions[0].text;
+  const body = encodeURIComponent(`Hello LEAT LED Team,
+
+We need factory pricing and IES files for:
+- Fixture: ${fTxt}
+- Power: ${wTxt}
+- Quantity: ${q} pcs
+
+Please reply with exact FOB Ningbo pricing and lead time.
+Thanks!`);
+  document.getElementById('rfqBtn').href = `mailto:info@ledlightings.cn?subject=${encodeURIComponent('Project RFQ: ' + fTxt + ' x ' + q)}&body=${body}`;
+}
+['fix','watt','cct','qty'].forEach(id => document.getElementById(id).addEventListener('input', upd));
+upd();
+</script>
+</body></html>
