@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>JXPACK Guangzhou | Custom Cosmetic & Perfume Bottle FOB Quote (Preview)</title>
+<style>
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif; background:#0B0F19; color:#F8FAFC; line-height:1.6; }
+  .nav { max-width:1100px; margin:0 auto; padding:16px 20px; display:flex; justify-content:space-between; align-items:center; gap:12px; border-bottom:1px solid #243047; }
+  .brand { font-size:20px; font-weight:900; }
+  .brand span { color:#EAB308; }
+  .wrap { max-width:1100px; margin:0 auto; padding:40px 20px 60px; display:grid; grid-template-columns:1fr 1.05fr; gap:32px; align-items:start; }
+  @media(max-width:860px){ .wrap { grid-template-columns:1fr; } }
+  .badge { display:inline-block; background:#EAB30822; color:#EAB308; border:1px solid #EAB30855; padding:6px 14px; border-radius:999px; font-size:12px; font-weight:700; margin-bottom:12px; }
+  h1 { font-size:clamp(28px,4vw,42px); font-weight:900; line-height:1.15; margin-bottom:14px; }
+  .lead { color:#94A3B8; font-size:15px; margin-bottom:22px; }
+  .calc { background:#131A2A; border:1px solid #243047; border-radius:20px; padding:24px; box-shadow:0 20px 50px rgba(0,0,0,0.18); }
+  .calc h2 { font-size:20px; font-weight:800; margin-bottom:4px; }
+  .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+  label { display:block; font-size:12px; font-weight:700; color:#94A3B8; margin:12px 0 5px; }
+  select, input { width:100%; padding:10px 12px; border-radius:10px; border:1px solid #334155; background:#0B1120; color:#F8FAFC; font-size:14px; }
+  .out { margin-top:18px; background:#0F172A; color:#F8FAFC; border:1px solid #EAB30866; border-radius:14px; padding:18px; display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
+  .out b { display:block; font-size:21px; color:#EAB308; }
+  .out span { font-size:11px; color:#94A3B8; }
+  .cta { display:block; text-align:center; margin-top:14px; background:#EAB308; color:#111827; text-decoration:none; padding:13px; border-radius:12px; font-weight:900; font-size:15px; }
+</style>
+</head>
+<body>
+
+<div style="background:#0B1120;color:#E2E8F0;font-size:13px;padding:10px 16px;text-align:center;border-bottom:1px solid rgba(255,255,255,0.12);line-height:1.5;">
+  <span style="background:#10B981;color:#052E16;font-weight:700;padding:2px 8px;border-radius:999px;margin-right:8px;">Interactive RFQ Preview</span>
+  Unofficial B2B Quote Configurator preview built for your review by LinShen Studio (¥699 turnkey source delivery & integration) · Contact: <a href="mailto:zid.liu11@gmail.com" style="color:#38BDF8;text-decoration:underline;">zid.liu11@gmail.com</a>
+</div>
+
+<div class="nav">
+  <div class="brand">JXPACK <span>GUANGZHOU COSMETIC PACKAGING</span></div>
+  <div style="font-size:13px;color:#94A3B8;">Guangzhou Direct Factory · info@jxpack.com</div>
+</div>
+<main class="wrap">
+  <div>
+    <div class="badge">Skincare, Serum & Perfume Bottle OEM Supplier</div>
+    <h1>Instant Cosmetic Packaging MOQ & FOB Guangzhou Estimator</h1>
+    <p class="lead">Help indie beauty brands & global skincare buyers configure serum droppers, glass perfume bottles, frosting/hot-stamping finishes, and MOQ tiers with instant ballpark FOB numbers.</p>
+  </div>
+  <section class="calc">
+    <h2>Interactive Instant Spec & Quote Estimator</h2>
+    
+    <div class="grid2">
+      <div><label>Container Type</label><select id="typ"><option value="drop" selected>30ml Glass Serum Dropper Bottle</option><option value="perf">50ml Heavy-Base Perfume Glass Bottle</option><option value="lotion">100ml Frosted Lotion Pump Bottle</option><option value="jar">50g Double-Wall Cream Jar</option></select></div>
+      <div><label>Decoration Craft</label><select id="dec"><option value="1.0">Clear / Frosted Glass (No Print)</option><option value="1.18" selected>Color Spray + Silkscreen Logo</option><option value="1.32">Electroplating + Hot Gold Stamping</option></select></div>
+    </div>
+    <label>Order Quantity (pcs)</label>
+    <select id="qty"><option value="1000">1,000 pcs (Stock Mold Custom Print)</option><option value="3000" selected>3,000 pcs (Standard Brand Launch)</option><option value="10000">10,000 pcs (Custom Color/Mold)</option><option value="30000">30,000+ pcs (Key Account)</option></select>
+    
+    <div class="out">
+      <div><span>Ref. FOB Unit</span><b id="o1">-</b></div>
+      <div><span>Est. Batch FOB</span><b id="o2">-</b></div>
+      <div><span>Custom Sample</span><b id="o3">-</b></div>
+    </div>
+    <a class="cta" id="rfqBtn" href="#">Request Free Samples & Exact Factory Quote →</a>
+  </section>
+</main>
+<script>
+    const B={drop:0.46,perf:0.88,lotion:0.68,jar:0.74}, D={1000:1.25,3000:1.0,10000:0.82,30000:0.71};
+    function upd(){
+      const t=document.getElementById('typ').value, d=+document.getElementById('dec').value, q=parseInt(document.getElementById('qty').value,10);
+      const u=+(B[t]*d*D[q]).toFixed(2);
+      document.getElementById('o1').textContent='$'+u.toFixed(2);
+      document.getElementById('o2').textContent='$'+Math.round(u*q).toLocaleString();
+      document.getElementById('o3').textContent='7–10 Days';
+      const txt=document.getElementById('typ').selectedOptions[0].text;
+      const body=encodeURIComponent(`Hi JXPACK Team,\n\nRequesting quotation & sample availability for:\n- Container: ${txt}\n- Quantity: ${q} pcs\n\nPlease share exact FOB Guangzhou pricing and decoration template.\nBest regards,`);
+      document.getElementById('rfqBtn').href=`mailto:info@jxpack.com?subject=${encodeURIComponent('Cosmetic Bottle RFQ: '+txt+' x '+q)}&body=${body}`;
+    }
+    ['typ','dec','qty'].forEach(i=>document.getElementById(i).addEventListener('change',upd)); upd();
+    </script>
+</body></html>

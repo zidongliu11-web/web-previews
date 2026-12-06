@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Jiangcai Packaging | Eco PCR & Airless Bottle Instant Estimator (Preview)</title>
+<style>
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif; background:#F8FAFC; color:#0F172A; line-height:1.6; }
+  .nav { max-width:1100px; margin:0 auto; padding:16px 20px; display:flex; justify-content:space-between; align-items:center; gap:12px; border-bottom:1px solid #E2E8F0; }
+  .brand { font-size:20px; font-weight:900; }
+  .brand span { color:#0284C7; }
+  .wrap { max-width:1100px; margin:0 auto; padding:40px 20px 60px; display:grid; grid-template-columns:1fr 1.05fr; gap:32px; align-items:start; }
+  @media(max-width:860px){ .wrap { grid-template-columns:1fr; } }
+  .badge { display:inline-block; background:#0284C722; color:#0284C7; border:1px solid #0284C755; padding:6px 14px; border-radius:999px; font-size:12px; font-weight:700; margin-bottom:12px; }
+  h1 { font-size:clamp(28px,4vw,42px); font-weight:900; line-height:1.15; margin-bottom:14px; }
+  .lead { color:#475569; font-size:15px; margin-bottom:22px; }
+  .calc { background:#FFFFFF; border:1px solid #E2E8F0; border-radius:20px; padding:24px; box-shadow:0 20px 50px rgba(0,0,0,0.18); }
+  .calc h2 { font-size:20px; font-weight:800; margin-bottom:4px; }
+  .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+  label { display:block; font-size:12px; font-weight:700; color:#475569; margin:12px 0 5px; }
+  select, input { width:100%; padding:10px 12px; border-radius:10px; border:1px solid #CBD5E1; background:#FFFFFF; color:#0F172A; font-size:14px; }
+  .out { margin-top:18px; background:#0F172A; color:#F8FAFC; border:1px solid #0284C766; border-radius:14px; padding:18px; display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
+  .out b { display:block; font-size:21px; color:#0284C7; }
+  .out span { font-size:11px; color:#94A3B8; }
+  .cta { display:block; text-align:center; margin-top:14px; background:#0284C7; color:#FFFFFF; text-decoration:none; padding:13px; border-radius:12px; font-weight:900; font-size:15px; }
+</style>
+</head>
+<body>
+
+<div style="background:#0B1120;color:#E2E8F0;font-size:13px;padding:10px 16px;text-align:center;border-bottom:1px solid rgba(255,255,255,0.12);line-height:1.5;">
+  <span style="background:#10B981;color:#052E16;font-weight:700;padding:2px 8px;border-radius:999px;margin-right:8px;">Interactive RFQ Preview</span>
+  Unofficial B2B Quote Configurator preview built for your review by LinShen Studio (¥699 turnkey source delivery & integration) · Contact: <a href="mailto:zid.liu11@gmail.com" style="color:#38BDF8;text-decoration:underline;">zid.liu11@gmail.com</a>
+</div>
+
+<div class="nav">
+  <div class="brand">JIANGCAI <span>PCR & AIRLESS BOTTLES · GUANGZHOU</span></div>
+  <div style="font-size:13px;color:#475569;">Direct Factory · eric.xiao@jc-pac.com</div>
+</div>
+<main class="wrap">
+  <div>
+    <div class="badge">Sustainable PCR-PET/PE & Airless Skincare Packaging</div>
+    <h1>Sustainable PCR & Airless Bottle Instant FOB Quote Estimator</h1>
+    <p class="lead">Designed for clean-beauty & European/North American skincare brands seeking PCR recycled airless pump bottles and custom molds — generating clean, spec-ready RFQs for Eric's export sales team.</p>
+  </div>
+  <section class="calc">
+    <h2>Interactive Instant Spec & Quote Estimator</h2>
+    
+    <div class="grid2">
+      <div><label>Bottle Series</label><select id="ser"><option value="air30" selected>30ml PP/PCR Airless Pump Bottle</option><option value="air50">50ml Dual-Chamber Airless Bottle</option><option value="pet">120ml 100% PCR-PET Toner Bottle</option><option value="jar">50ml Refillable PCR Cream Jar</option></select></div>
+      <div><label>Eco Material Ratio</label><select id="pcr"><option value="1.0">Virgin PP / PETG</option><option value="1.08" selected>50% PCR Recycled Resin</option><option value="1.16">100% GRS-Certified PCR</option></select></div>
+    </div>
+    <label>Order Quantity (pcs)</label>
+    <select id="qty"><option value="3000">3,000 pcs</option><option value="5000" selected>5,000 pcs (Standard MOQ)</option><option value="10000">10,000 pcs</option><option value="50000">50,000 pcs</option></select>
+    
+    <div class="out">
+      <div><span>Ref. FOB Unit</span><b id="o1">-</b></div>
+      <div><span>Est. Batch FOB</span><b id="o2">-</b></div>
+      <div><span>Certification</span><b id="o3">-</b></div>
+    </div>
+    <a class="cta" id="rfqBtn" href="#">Send Spec to Eric for Exact FOB & Sample Quote →</a>
+  </section>
+</main>
+<script>
+    const B={air30:0.42,air50:0.79,pet:0.34,jar:0.65}, D={3000:1.18,5000:1.0,10000:0.86,50000:0.72};
+    function upd(){
+      const s=document.getElementById('ser').value, p=+document.getElementById('pcr').value, q=parseInt(document.getElementById('qty').value,10);
+      const u=+(B[s]*p*D[q]).toFixed(2);
+      document.getElementById('o1').textContent='$'+u.toFixed(2);
+      document.getElementById('o2').textContent='$'+Math.round(u*q).toLocaleString();
+      document.getElementById('o3').textContent='GRS Ready';
+      const txt=document.getElementById('ser').selectedOptions[0].text;
+      const body=encodeURIComponent(`Hi Eric / Jiangcai Team,\n\nWe are interested in:\n- Series: ${txt}\n- Quantity: ${q} pcs\n\nCould you share exact FOB pricing, GRS certification info, and sample lead time?\nBest,`);
+      document.getElementById('rfqBtn').href=`mailto:eric.xiao@jc-pac.com?subject=${encodeURIComponent('PCR/Airless Packaging RFQ: '+txt+' x '+q)}&body=${body}`;
+    }
+    ['ser','pcr','qty'].forEach(i=>document.getElementById(i).addEventListener('change',upd)); upd();
+    </script>
+</body></html>
