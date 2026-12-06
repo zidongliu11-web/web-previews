@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>嘉和会计 CPA, CGA | 蒙特利尔 20 年持牌事务所报税与记账估算 (预览版)</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:"PingFang SC",-apple-system,sans-serif;background:#F8FAFC;color:#0F172A;line-height:1.6;}
+.nav{max-width:1100px;margin:0 auto;padding:15px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;background:#fff;border-bottom:1px solid #E2E8F0;}
+.brand{font-size:20px;font-weight:900;} .brand span{color:#0F766E;}
+.pill{background:#0F766E;color:#fff;text-decoration:none;padding:8px 16px;border-radius:999px;font-weight:700;font-size:13px;}
+.wrap{max-width:1100px;margin:0 auto;padding:40px 20px 60px;display:grid;grid-template-columns:1.05fr 0.95fr;gap:32px;align-items:start;}
+@media(max-width:860px){.wrap{grid-template-columns:1fr;}}
+.badge{display:inline-block;background:#0F766E18;color:#0F766E;font-size:13px;font-weight:700;padding:6px 14px;border-radius:999px;margin-bottom:14px;}
+h1{font-size:clamp(28px,4vw,42px);font-weight:900;line-height:1.18;margin-bottom:14px;}
+.lead{color:#475569;font-size:15px;margin-bottom:22px;}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.c{background:#fff;border:1px solid #E2E8F0;border-radius:14px;padding:14px;}
+.c b{display:block;font-size:15px;color:#0F766E;} .c span{font-size:12px;color:#64748B;}
+.calc{background:#fff;border:1px solid #E2E8F0;border-radius:20px;padding:24px;box-shadow:0 20px 45px rgba(15,23,42,0.08);}
+label{display:block;font-size:13px;font-weight:700;margin:12px 0 5px;color:#334155;}
+select,input{width:100%;padding:10px 12px;border:1px solid #CBD5E1;border-radius:10px;font-size:14px;background:#fff;}
+.out{margin-top:18px;background:#0F172A;color:#fff;border-radius:16px;padding:18px;}
+.out .n{font-size:30px;font-weight:900;color:#FBBF24;margin:4px 0;}
+.out .s{font-size:12px;color:#CBD5E1;}
+.cta{display:block;text-align:center;margin-top:14px;background:#0F766E;color:#fff;text-decoration:none;padding:13px;border-radius:12px;font-weight:800;font-size:15px;}
+</style></head><body>
+<div style="background:#0F172A;color:#E2E8F0;font-size:13px;padding:10px 16px;text-align:center;border-bottom:1px solid rgba(255,255,255,0.12);line-height:1.5;">
+  <span style="background:#F59E0B;color:#111827;font-weight:700;padding:2px 8px;border-radius:999px;margin-right:8px;">专属官网预览</span>
+  本页面为林深工作室为贵司免费制作的 2026 手机+电脑高转化官网样板（非正式站），满意可 ¥599 买断源码并帮您上线 · 联系 <a href="mailto:zid.liu11@gmail.com" style="color:#38BDF8;text-decoration:underline;">zid.liu11@gmail.com</a>
+</div>
+
+<div class="nav"><div class="brand">嘉和会计 <span>CPA, CGA · 20年蒙城经验</span></div><a class="pill" href="#calc">免费初评预约</a></div>
+<main class="wrap">
+<div><div class="badge">20+ 年加拿大事务所实战 · 蒙特利尔持牌 CPA</div><h1>20 年持牌 CPA 把关，让您的蒙城个人与公司税务更稳、更省</h1><p class="lead">深耕蒙特利尔华人社区 20 余年，专精注册公司报税、商业簿记、新移民资产税务筹划与 CRA/魁省税局审计应对。</p><div class="cards"><div class="c"><b>🏛️ 20年 CPA 持牌经验</b><span>熟悉联邦与魁省复杂税法与审查口径</span></div><div class="c"><b>🏢 公司税与财务报表</b><span>股东分红工资最优配比，合规降税</span></div><div class="c"><b>📒 月度/季度规范簿记</b><span>清晰财务月报，省心应对银行与税局</span></div><div class="c"><b>👨‍👩‍👧 个人与家庭税务规划</b><span>RRSP/TFSA/房产资本利得精细核算</span></div></div></div>
+<section class="calc" id="calc"><h2 style="font-size:20px;font-weight:800;margin-bottom:6px;">2026 财税服务快速评估</h2><label>需要办理的业务</label><select id="t"><option value="ind">个人/家庭双税申报</option><option value="biz" selected>注册公司年度报税 + 报表</option><option value="book">中小企业月度簿记 + GST/QST</option><option value="audit">税局查税复议 / 历史补税</option></select>
+    <label>预计资料复杂程度</label><select id="c"><option value="0" selected>常规标准账目</option><option value="180">含多套投资房 / 股票 / 跨省收入</option></select>
+<div class="out"><div style="font-size:12px;color:#94A3B8;" id="oL">参考预估（CAD）</div><div class="n" id="oV">-</div><div class="s" id="oS">-</div></div>
+<a class="cta" id="ctaBtn" href="#">一键发需求预约嘉和 CPA 老师 →</a></section>
+</main><script>const B={ind:[130,'个人/家庭报税'],biz:[780,'公司年度报税'],book:[280,'月度簿记外包'],audit:[450,'税局审查/补税评估']};
+    function u(){const t=document.getElementById('t').value,c=+document.getElementById('c').value,lo=B[t][0]+c;
+    document.getElementById('oV').textContent=`$${lo} – $${lo+120} CAD`+(t==='book'?' / 月':'');
+    document.getElementById('oS').textContent='由 20 年经验 CPA, CGA 亲自复核把关';
+    document.getElementById('ctaBtn').href=`mailto:quickaccounting668@gmail.com?subject=${encodeURIComponent('嘉和会计预约咨询 - '+B[t][1])}&body=${encodeURIComponent('您好嘉和会计老师，我在线评估了【'+B[t][1]+'】，想预约咨询具体报价与资料清单。我的电话/微信：')}`;}
+    ['t','c'].forEach(i=>document.getElementById(i).addEventListener('change',u));u();</script></body></html>
