@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tony 会计税务 | 蒙特利尔新老移民税务规划与海外资产申报估算 (预览版)</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:"PingFang SC",-apple-system,sans-serif;background:#F8FAFC;color:#0F172A;line-height:1.6;}
+.nav{max-width:1100px;margin:0 auto;padding:15px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;background:#fff;border-bottom:1px solid #E2E8F0;}
+.brand{font-size:20px;font-weight:900;} .brand span{color:#1D4ED8;}
+.pill{background:#1D4ED8;color:#fff;text-decoration:none;padding:8px 16px;border-radius:999px;font-weight:700;font-size:13px;}
+.wrap{max-width:1100px;margin:0 auto;padding:40px 20px 60px;display:grid;grid-template-columns:1.05fr 0.95fr;gap:32px;align-items:start;}
+@media(max-width:860px){.wrap{grid-template-columns:1fr;}}
+.badge{display:inline-block;background:#1D4ED818;color:#1D4ED8;font-size:13px;font-weight:700;padding:6px 14px;border-radius:999px;margin-bottom:14px;}
+h1{font-size:clamp(28px,4vw,42px);font-weight:900;line-height:1.18;margin-bottom:14px;}
+.lead{color:#475569;font-size:15px;margin-bottom:22px;}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.c{background:#fff;border:1px solid #E2E8F0;border-radius:14px;padding:14px;}
+.c b{display:block;font-size:15px;color:#1D4ED8;} .c span{font-size:12px;color:#64748B;}
+.calc{background:#fff;border:1px solid #E2E8F0;border-radius:20px;padding:24px;box-shadow:0 20px 45px rgba(15,23,42,0.08);}
+label{display:block;font-size:13px;font-weight:700;margin:12px 0 5px;color:#334155;}
+select,input{width:100%;padding:10px 12px;border:1px solid #CBD5E1;border-radius:10px;font-size:14px;background:#fff;}
+.out{margin-top:18px;background:#0F172A;color:#fff;border-radius:16px;padding:18px;}
+.out .n{font-size:30px;font-weight:900;color:#FBBF24;margin:4px 0;}
+.out .s{font-size:12px;color:#CBD5E1;}
+.cta{display:block;text-align:center;margin-top:14px;background:#1D4ED8;color:#fff;text-decoration:none;padding:13px;border-radius:12px;font-weight:800;font-size:15px;}
+</style></head><body>
+<div style="background:#0F172A;color:#E2E8F0;font-size:13px;padding:10px 16px;text-align:center;border-bottom:1px solid rgba(255,255,255,0.12);line-height:1.5;">
+  <span style="background:#F59E0B;color:#111827;font-weight:700;padding:2px 8px;border-radius:999px;margin-right:8px;">专属官网预览</span>
+  本页面为林深工作室为贵司免费制作的 2026 手机+电脑高转化官网样板（非正式站），满意可 ¥599 买断源码并帮您上线 · 联系 <a href="mailto:zid.liu11@gmail.com" style="color:#38BDF8;text-decoration:underline;">zid.liu11@gmail.com</a>
+</div>
+
+<div class="nav"><div class="brand">Tony 会计税务 <span>Montreal Tax & Planning</span></div><a class="pill" href="#calc">2026 报税预约</a></div>
+<main class="wrap">
+<div><div class="badge">蒙特利尔新老移民税务规划 · 海外资产 T1135 · 家庭双税</div><h1>蒙城新老移民税务与海外资产申报，30 秒看清 2026 方案</h1><p class="lead">专注大蒙特利尔家庭报税、新移民登陆首年税务规划、海外资产合规申报（T1135）与自雇抵税优化，让联邦+魁省双税报得稳妥又省心。</p><div class="cards"><div class="c"><b>🌏 海外资产 T1135 合规</b><span>房产/存款/股权首次申报与持续跟进</span></div><div class="c"><b>👨‍👩‍👧 家庭联邦+魁省双税</b><span>最大化牛奶金、托儿退税与家庭抵扣</span></div><div class="c"><b>💼 自雇与投资收益</b><span>出租房、美股/加股盈亏精细核算</span></div><div class="c"><b>📅 2026 提前预约排期</b><span>一对一耐心中文解答，收费透明</span></div></div></div>
+<section class="calc" id="calc"><h2 style="font-size:20px;font-weight:800;margin-bottom:6px;">2026 蒙城报税服务快速预估</h2><label>报税场景</label><select id="t"><option value="fam" selected>家庭联合双税（联邦 + 魁省）</option><option value="new">新移民首年报税 + 海外资产 T1135</option><option value="self">自雇 / 投资房 / 股票交易双税</option><option value="stu">留学生 / 单身标准双税</option></select>
+    <label>是否需要历年补报或规划咨询</label><select id="e"><option value="0" selected>仅申报 2026 当季税表</option><option value="120">含专项节税规划 / 补报评估</option></select>
+<div class="out"><div style="font-size:12px;color:#94A3B8;">参考预估（CAD）</div><div class="n" id="oV">-</div><div class="s" id="oS">-</div></div>
+<a class="cta" id="ctaBtn" href="#">一键预约 Tony 老师报税评估 →</a></section>
+</main><script>const B={fam:[140,'家庭双税'],new:[260,'新移民+T1135'],self:[220,'自雇/投资房双税'],stu:[70,'留学生/单身双税']};
+    function u(){const t=document.getElementById('t').value,e=+document.getElementById('e').value,lo=B[t][0]+e;
+    document.getElementById('oV').textContent=`$${lo} – $${lo+70} CAD`;
+    document.getElementById('oS').textContent='含联邦 CRA 与魁省 Revenu Québec 双表电子递交';
+    document.getElementById('ctaBtn').href=`mailto:tonyhappy2013@gmail.com?subject=${encodeURIComponent('蒙城报税咨询 - '+B[t][1])}&body=${encodeURIComponent('您好 Tony 老师，我在线预估了【'+B[t][1]+'】，想预约 2026 报税季咨询与资料清单。我的微信/电话：')}`;}
+    ['t','e'].forEach(i=>document.getElementById(i).addEventListener('change',u));u();</script></body></html>

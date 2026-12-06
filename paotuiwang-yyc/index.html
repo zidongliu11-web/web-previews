@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>卡城跑腿王 | 卡尔加里搬家·机场接送·长途运送·家具拆装估价 (预览版)</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:"PingFang SC",-apple-system,sans-serif;background:#F8FAFC;color:#0F172A;line-height:1.6;}
+.nav{max-width:1100px;margin:0 auto;padding:15px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;background:#fff;border-bottom:1px solid #E2E8F0;}
+.brand{font-size:20px;font-weight:900;} .brand span{color:#0284C7;}
+.pill{background:#0284C7;color:#fff;text-decoration:none;padding:8px 16px;border-radius:999px;font-weight:700;font-size:13px;}
+.wrap{max-width:1100px;margin:0 auto;padding:40px 20px 60px;display:grid;grid-template-columns:1.05fr 0.95fr;gap:32px;align-items:start;}
+@media(max-width:860px){.wrap{grid-template-columns:1fr;}}
+.badge{display:inline-block;background:#0284C718;color:#0284C7;font-size:13px;font-weight:700;padding:6px 14px;border-radius:999px;margin-bottom:14px;}
+h1{font-size:clamp(28px,4vw,42px);font-weight:900;line-height:1.18;margin-bottom:14px;}
+.lead{color:#475569;font-size:15px;margin-bottom:22px;}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.c{background:#fff;border:1px solid #E2E8F0;border-radius:14px;padding:14px;}
+.c b{display:block;font-size:15px;color:#0284C7;} .c span{font-size:12px;color:#64748B;}
+.calc{background:#fff;border:1px solid #E2E8F0;border-radius:20px;padding:24px;box-shadow:0 20px 45px rgba(15,23,42,0.08);}
+label{display:block;font-size:13px;font-weight:700;margin:12px 0 5px;color:#334155;}
+select,input{width:100%;padding:10px 12px;border:1px solid #CBD5E1;border-radius:10px;font-size:14px;background:#fff;}
+.out{margin-top:18px;background:#0F172A;color:#fff;border-radius:16px;padding:18px;}
+.out .n{font-size:30px;font-weight:900;color:#FBBF24;margin:4px 0;}
+.out .s{font-size:12px;color:#CBD5E1;}
+.cta{display:block;text-align:center;margin-top:14px;background:#0284C7;color:#fff;text-decoration:none;padding:13px;border-radius:12px;font-weight:800;font-size:15px;}
+</style></head><body>
+<div style="background:#0F172A;color:#E2E8F0;font-size:13px;padding:10px 16px;text-align:center;border-bottom:1px solid rgba(255,255,255,0.12);line-height:1.5;">
+  <span style="background:#F59E0B;color:#111827;font-weight:700;padding:2px 8px;border-radius:999px;margin-right:8px;">专属官网预览</span>
+  本页面为林深工作室为贵司免费制作的 2026 手机+电脑高转化官网样板（非正式站），满意可 ¥599 买断源码并帮您上线 · 联系 <a href="mailto:zid.liu11@gmail.com" style="color:#38BDF8;text-decoration:underline;">zid.liu11@gmail.com</a>
+</div>
+
+<div class="nav"><div class="brand">卡城跑腿王 <span>Calgary Moving & Delivery</span></div><a class="pill" href="#calc">30 秒透明估价</a></div>
+<main class="wrap">
+<div><div class="badge">卡尔加里本地 · 搬家 · 机场接送 · IKEA 拆装 · 长途运送</div><h1>卡尔加里全能搬家与接送，30 秒算清费用立刻预约</h1><p class="lead">专注卡城住宅/商业搬家、YYC 机场准点接送、长途跨城货运与 IKEA 大小件家具拆装，随叫随到、价格实在、服务贴心。</p><div class="cards"><div class="c"><b>🚚 住宅与商业搬家</b><span>灵活车型匹配公寓、House 与办公室</span></div><div class="c"><b>✈️ YYC 机场准时接送</b><span>新移民落地与留学生接机省心直达</span></div><div class="c"><b>🛠️ IKEA 家具提货拆装</b><span>代提货、搬上楼并专业安装到位</span></div><div class="c"><b>🛣️ 阿省长途专车运送</b><span>埃德蒙顿/班夫/红鹿市门到门直达</span></div></div></div>
+<section class="calc" id="calc"><h2 style="font-size:20px;font-weight:800;margin-bottom:6px;">卡城搬家 / 接送 30 秒估价</h2><label>服务类型</label><select id="s"><option value="mv" selected>卡城市内搬家（2人+货车）</option><option value="ikea">IKEA / 家具店提货 + 上楼安装</option><option value="yyc">YYC 机场专车接送</option><option value="long">阿省跨城长途搬运</option></select>
+    <label>预计耗时 / 规模</label><select id="h"><option value="2">2 小时 / 小件</option><option value="3" selected>3 小时 / 标准</option><option value="5">5 小时 / 大件整搬</option></select>
+<div class="out"><div style="font-size:12px;color:#94A3B8;">参考预估（CAD）</div><div class="n" id="oV">-</div><div class="s" id="oS">-</div></div>
+<a class="cta" id="ctaBtn" href="#">一键联系卡城跑腿王确认档期 →</a></section>
+</main><script>const B={mv:[140,'市内搬家'],ikea:[95,'家具提货拆装'],yyc:[55,'YYC机场接送'],long:[180,'跨城长途搬运']};
+    function u(){const s=document.getElementById('s').value,h=+document.getElementById('h').value;
+    const lo=s==='yyc'?55:B[s][0]*h, hi=lo+(s==='yyc'?30:70);
+    document.getElementById('oV').textContent=`$${lo} – $${hi} CAD`;
+    document.getElementById('oS').textContent='卡城本地口碑团队 · 最终以地址与物品清单确认';
+    document.getElementById('ctaBtn').href=`mailto:paotuiwang@gmail.com?subject=${encodeURIComponent('卡城跑腿王预约 - '+B[s][1])}&body=${encodeURIComponent('您好卡城跑腿王，我想预约【'+B[s][1]+'】，日期与起止地址是：')}`;}
+    ['s','h'].forEach(i=>document.getElementById(i).addEventListener('change',u));u();</script></body></html>
