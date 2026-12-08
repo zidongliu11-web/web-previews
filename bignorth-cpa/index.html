@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Bignorth CPA 张燕春 | 2026 加拿大个人税·公司税·海外资产报税估算 (预览版)</title>
+<style>
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:"PingFang SC",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; background:#F8FAFC; color:#0F172A; line-height:1.6; }
+  .nav { max-width:1100px; margin:0 auto; padding:15px 20px; display:flex; justify-content:space-between; align-items:center; gap:12px; background:#fff; border-bottom:1px solid #E2E8F0; }
+  .brand { font-size:20px; font-weight:900; }
+  .brand span { color:#1D4ED8; }
+  .tel { background:#1D4ED8; color:#fff; text-decoration:none; padding:8px 16px; border-radius:999px; font-weight:700; font-size:14px; white-space:nowrap; }
+  .wrap { max-width:1100px; margin:0 auto; padding:40px 20px 60px; display:grid; grid-template-columns:1.05fr 0.95fr; gap:32px; align-items:start; }
+  @media(max-width:860px){ .wrap { grid-template-columns:1fr; } }
+  .badge { display:inline-block; background:#1D4ED818; color:#1D4ED8; font-size:13px; font-weight:700; padding:6px 14px; border-radius:999px; margin-bottom:14px; }
+  h1 { font-size:clamp(28px,4vw,43px); font-weight:900; line-height:1.18; margin-bottom:14px; }
+  .lead { color:#475569; font-size:15px; margin-bottom:22px; }
+  .cards { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+  .c { background:#fff; border:1px solid #E2E8F0; border-radius:14px; padding:14px; }
+  .c b { display:block; font-size:15px; color:#1D4ED8; margin-bottom:2px; }
+  .c span { font-size:12px; color:#64748B; }
+  .calc { background:#fff; border:1px solid #E2E8F0; border-radius:20px; padding:24px; box-shadow:0 20px 45px rgba(15,23,42,0.08); }
+  .calc h2 { font-size:20px; font-weight:800; margin-bottom:6px; }
+  label { display:block; font-size:13px; font-weight:700; margin:12px 0 5px; color:#334155; }
+  select, input { width:100%; padding:10px 12px; border:1px solid #CBD5E1; border-radius:10px; font-size:14px; background:#fff; }
+  .out { margin-top:18px; background:#0F172A; color:#fff; border-radius:16px; padding:18px; }
+  .out .n { font-size:30px; font-weight:900; color:#FBBF24; margin:4px 0; }
+  .out .s { font-size:12px; color:#CBD5E1; }
+  .cta { display:block; text-align:center; margin-top:14px; background:#1D4ED8; color:#fff; text-decoration:none; padding:13px; border-radius:12px; font-weight:800; font-size:15px; }
+</style>
+</head>
+<body>
+
+<div style="background:#0F172A;color:#E2E8F0;font-size:13px;padding:10px 16px;text-align:center;border-bottom:1px solid rgba(255,255,255,0.12);line-height:1.5;">
+  <span style="background:#F59E0B;color:#111827;font-weight:700;padding:2px 8px;border-radius:999px;margin-right:8px;">专属改版预览</span>
+  本页面为林深工作室为贵司免费制作的 2026 移动端高转化改版样板（非贵司当前正式站），满意可 ¥599 打包带走全套源码并协助上线 · 联系 <a href="mailto:zid.liu11@gmail.com" style="color:#38BDF8;text-decoration:underline;">zid.liu11@gmail.com</a>
+</div>
+
+<div class="nav">
+  <div class="brand">Bignorth CPA 张燕春 <span>加美双料 CPA 事务所</span></div>
+  <a class="tel" href="mailto:bignorthcpa@gmail.com">✉️ 预约报税咨询</a>
+</div>
+<main class="wrap">
+  <div>
+    <div class="badge">加拿大 & 美国双料 CPA · 跨境税务 · 公司 T2 & T1135</div>
+    <h1>2026 报税季提前规划：30 秒估算您的个人/公司报税与节税方案</h1>
+    <p class="lead">专精加拿大个人所得税（T1）、中小企业公司税（T2）、新移民海外资产申报（T1135）与留学生退税。访客 30 秒选清报税场景，一键提交清单预约 CPA 顾问。</p>
+    <div class="cards"><div class="c"><b>🧾 个人与家庭 T1 报税</b><span>工资、房租、投资收益、RRSP/FHSA 抵扣</span></div><div class="c"><b>🏢 公司 T2 报税与记账</b><span>自雇转公司、股东分红工资最优配比</span></div><div class="c"><b>🌏 新移民海外资产 T1135</b><span>首次登陆申报合规指导，避免 CRA 罚款</span></div><div class="c"><b>🎓 留学生与远程全加服务</b><span>学费抵税额留存、GST/碳税补贴申领</span></div></div>
+  </div>
+  <section class="calc">
+    <h2>2026 报税服务与费用快速预估</h2>
+    
+    <label>报税主体类型</label>
+    <select id="typ"><option value="stu">留学生 / 单身 T4 个人报税</option><option value="fam" selected>家庭联合报税（含投资/房租/自雇）</option><option value="t1135">新移民个人税 + 海外资产 T1135 申报</option><option value="corp">加拿大注册公司 T2 报税 + 财务报表</option></select>
+    <label>是否涉及自雇 / 出租房 / 股票加密交易</label>
+    <select id="ext"><option value="0">不涉及（标准 T4/T5）</option><option value="120" selected>含 1–2 项出租房 / 自雇 / 股票盈亏</option><option value="260">含多套房产 / 跨境资产复杂规划</option></select>
+    <label>交付紧迫度</label>
+    <select id="urg"><option value="0" selected>常规排期（3–5 个工作日）</option><option value="60">加急处理（48 小时内出草稿）</option></select>
+    
+    <div class="out">
+      <div style="font-size:12px;color:#94A3B8;" id="oLbl">参考预估（CAD）</div>
+      <div class="n" id="oVal">-</div>
+      <div class="s" id="oSub">-</div>
+    </div>
+    <a class="cta" id="ctaBtn" href="#">一键发资料意向给Bignorth CPA 张燕春 →</a>
+  </section>
+</main>
+<script>
+    const B={stu:[65,'留学生/单身 T1 报税'],fam:[140,'家庭 T1 报税'],t1135:[280,'新移民 + 海外资产 T1135'],corp:[680,'公司 T2 报税与报表']};
+    function u(){
+      const t=document.getElementById('typ').value, e=+document.getElementById('ext').value, ug=+document.getElementById('urg').value;
+      const lo=B[t][0]+e+ug, hi=lo+80;
+      document.getElementById('oVal').textContent=`$${lo} – $${hi} CAD`;
+      document.getElementById('oSub').textContent=`含 CRA 电子报税提交与基础节税核查 · 最终以资料复杂度确认`;
+      const b=encodeURIComponent(`您好Bignorth CPA 张燕春，我在线预估了【${B[t][1]}】（参考区间 $${lo}–$${hi} CAD），想预约 2026 报税季资料评估与排期。我的微信/电话：`);
+      document.getElementById('ctaBtn').href=`mailto:bignorthcpa@gmail.com?subject=${encodeURIComponent('2026报税咨询 - '+B[t][1])}&body=${b}`;
+    }
+    ['typ','ext','urg'].forEach(i=>document.getElementById(i).addEventListener('change',u)); u();
+    </script>
+</body></html>

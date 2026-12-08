@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sandra Chung 锺翠珊 | RBC 资深房屋贷款专家 · 2026 房贷额度与压力测试计算器 (预览版)</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:"PingFang SC",-apple-system,sans-serif;background:#F8FAFC;color:#0F172A;line-height:1.6;}
+.nav{max-width:1100px;margin:0 auto;padding:15px 20px;display:flex;justify-content:space-between;align-items:center;background:#fff;border-bottom:1px solid #E2E8F0;}
+.brand{font-size:20px;font-weight:900;} .brand span{color:#0F766E;}
+.wrap{max-width:1100px;margin:0 auto;padding:40px 20px 60px;display:grid;grid-template-columns:1.05fr 0.95fr;gap:32px;align-items:start;}
+@media(max-width:860px){.wrap{grid-template-columns:1fr;}}
+.badge{display:inline-block;background:#0F766E18;color:#0F766E;font-size:13px;font-weight:700;padding:6px 14px;border-radius:999px;margin-bottom:14px;}
+h1{font-size:clamp(28px,4vw,42px);font-weight:900;line-height:1.18;margin-bottom:14px;}
+.lead{color:#475569;font-size:15px;margin-bottom:22px;}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.c{background:#fff;border:1px solid #E2E8F0;border-radius:14px;padding:14px;}
+.c b{display:block;font-size:15px;color:#0F766E;} .c span{font-size:12px;color:#64748B;}
+.calc{background:#fff;border:1px solid #E2E8F0;border-radius:20px;padding:24px;box-shadow:0 20px 45px rgba(15,23,42,0.08);}
+label{display:block;font-size:13px;font-weight:700;margin:12px 0 5px;color:#334155;}
+select,input{width:100%;padding:10px 12px;border:1px solid #CBD5E1;border-radius:10px;font-size:14px;background:#fff;}
+.out{margin-top:18px;background:#0F172A;color:#fff;border-radius:16px;padding:18px;display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.out b{display:block;font-size:24px;color:#FBBF24;} .out span{font-size:11px;color:#94A3B8;}
+.cta{display:block;text-align:center;margin-top:14px;background:#0F766E;color:#fff;text-decoration:none;padding:13px;border-radius:12px;font-weight:800;font-size:15px;}
+</style></head><body>
+<div style="background:#0F172A;color:#E2E8F0;font-size:13px;padding:10px 16px;text-align:center;border-bottom:1px solid rgba(255,255,255,0.12);line-height:1.5;">
+  <span style="background:#F59E0B;color:#111827;font-weight:700;padding:2px 8px;border-radius:999px;margin-right:8px;">专属贷款主页预览</span>
+  本页面为林深工作室为您免费制作的 2026 房贷预批/压力测试计算器主页样板（非正式站），满意可 ¥599 买断源码并帮您上线 · 联系 <a href="mailto:zid.liu11@gmail.com" style="color:#38BDF8;text-decoration:underline;">zid.liu11@gmail.com</a>
+</div>
+
+<div class="nav"><div class="brand">Sandra Chung 锺翠珊 <span>RBC 资深房屋贷款专家</span></div><span style="font-size:13px;font-weight:700;color:#0F766E;">免费房贷预批 Pre-Approval</span></div>
+<main class="wrap">
+<div>
+  <div class="badge">多伦多 RBC 资深房贷专家 · 置业 · 续约转贷 · 新移民专项</div>
+  <h1>30 秒测算您的加拿大房贷最高额度与续约月供</h1>
+  <p class="lead">告别反复手算压力测试：访客在微信打开即可根据家庭年收入、首付与贷款场景，30 秒算出 A 类银行参考可贷额度与月供，一键向 Sandra Chung 锺翠珊 申请 120 天利率锁定预批。</p>
+  <div class="cards">
+    <div class="c"><b>🏦 对接多家银行与机构</b><span>A 类五大行、B 类替代贷款与灵活私贷方案</span></div>
+    <div class="c"><b>🔄 2026 续约转贷省息</b><span>Refinance / Switch 比价，帮您立省月供</span></div>
+    <div class="c"><b>💼 自雇与新移民专项</b><span>针对自雇报税、工签及高净值客户定制批核</span></div>
+    <div class="c"><b>🔒 120 天免费锁利率</b><span>免费出正式 Pre-Approval 预批信，看房更有底气</span></div>
+  </div>
+</div>
+<section class="calc">
+  <h2 style="font-size:20px;font-weight:800;margin-bottom:6px;">2026 加拿大房贷额度 & 月供试算器</h2>
+  <label>家庭税前年收入：<span id="incV" style="color:#0F766E;">$160,000</span> CAD</label>
+  <input id="inc" type="range" min="60000" max="500000" step="10000" value="160000" style="padding:0;border:none;" />
+  <label>准备首付金额：<span id="dpV" style="color:#0F766E;">$250,000</span> CAD</label>
+  <input id="dp" type="range" min="50000" max="1500000" step="25000" value="250000" style="padding:0;border:none;" />
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+    <div><label>贷款类型</label><select id="typ"><option value="a" selected>A 类主流银行（常规收入）</option><option value="b">B 类 / 自雇灵活方案</option><option value="ref">2026 续约 / 转贷 Refinance</option></select></div>
+    <div><label>参考利率</label><select id="rt"><option value="4.19">3年固定 ~4.19%</option><option value="4.39" selected>5年固定 ~4.39%</option><option value="4.65">5年浮动 ~4.65%</option></select></div>
+  </div>
+  <div class="out">
+    <div><span>参考最高可贷额度</span><b id="maxOut">$720,000</b></div>
+    <div><span>满额预估月供（25年）</span><b id="pmtOut">$3,955/月</b></div>
+  </div>
+  <a class="cta" id="ctaBtn" href="#">一键发预算给 Sandra Chung 锺翠珊 免费申请预批 →</a>
+</section>
+</main>
+<script>
+function u(){
+  const inc=+document.getElementById('inc').value, dp=+document.getElementById('dp').value, t=document.getElementById('typ').value, rt=+document.getElementById('rt').value/100;
+  document.getElementById('incV').textContent='$'+inc.toLocaleString();
+  document.getElementById('dpV').textContent='$'+dp.toLocaleString();
+  const mult = t==='b' ? 5.2 : 4.5;
+  const maxLoan = Math.round(inc * mult / 5000) * 5000;
+  const r=rt/12, n=300;
+  const pmt=Math.round(maxLoan*(r*Math.pow(1+r,n))/(Math.pow(1+r,n)-1));
+  document.getElementById('maxOut').textContent='$'+maxLoan.toLocaleString();
+  document.getElementById('pmtOut').textContent='$'+pmt.toLocaleString()+'/月';
+  const tTxt=document.getElementById('typ').selectedOptions[0].text;
+  const body=encodeURIComponent(`您好 Sandra Chung 锺翠珊，我在线试算了房贷预批（家庭年收入约 $${inc.toLocaleString()}，首付约 $${dp.toLocaleString()}，类型：${tTxt}），想免费咨询最新银行利率与预批方案。我的微信/电话：`);
+  document.getElementById('ctaBtn').href=`mailto:Chungsandra@gmail.com?subject=${encodeURIComponent('多伦多房贷预批咨询 - '+tTxt)}&body=${body}`;
+}
+['inc','dp','typ','rt'].forEach(i=>document.getElementById(i).addEventListener('input',u)); u();
+</script></body></html>
