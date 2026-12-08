@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>阳光牙科 Sun Dentistry Dental | 温哥华华人牙医 CDCP 牙保与洗牙植牙自付估算 (预览版)</title>
+<style>
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:"PingFang SC",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; background:#F8FAFC; color:#0F172A; line-height:1.6; }
+  .nav { max-width:1100px; margin:0 auto; padding:15px 20px; display:flex; justify-content:space-between; align-items:center; gap:12px; background:#fff; border-bottom:1px solid #E2E8F0; }
+  .brand { font-size:20px; font-weight:900; }
+  .brand span { color:#0284C7; }
+  .tel { background:#0284C7; color:#fff; text-decoration:none; padding:8px 16px; border-radius:999px; font-weight:700; font-size:14px; white-space:nowrap; }
+  .wrap { max-width:1100px; margin:0 auto; padding:40px 20px 60px; display:grid; grid-template-columns:1.05fr 0.95fr; gap:32px; align-items:start; }
+  @media(max-width:860px){ .wrap { grid-template-columns:1fr; } }
+  .badge { display:inline-block; background:#0284C718; color:#0284C7; font-size:13px; font-weight:700; padding:6px 14px; border-radius:999px; margin-bottom:14px; }
+  h1 { font-size:clamp(28px,4vw,43px); font-weight:900; line-height:1.18; margin-bottom:14px; }
+  .lead { color:#475569; font-size:15px; margin-bottom:22px; }
+  .cards { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+  .c { background:#fff; border:1px solid #E2E8F0; border-radius:14px; padding:14px; }
+  .c b { display:block; font-size:15px; color:#0284C7; margin-bottom:2px; }
+  .c span { font-size:12px; color:#64748B; }
+  .calc { background:#fff; border:1px solid #E2E8F0; border-radius:20px; padding:24px; box-shadow:0 20px 45px rgba(15,23,42,0.08); }
+  .calc h2 { font-size:20px; font-weight:800; margin-bottom:6px; }
+  label { display:block; font-size:13px; font-weight:700; margin:12px 0 5px; color:#334155; }
+  select, input { width:100%; padding:10px 12px; border:1px solid #CBD5E1; border-radius:10px; font-size:14px; background:#fff; }
+  .out { margin-top:18px; background:#0F172A; color:#fff; border-radius:16px; padding:18px; }
+  .out .n { font-size:30px; font-weight:900; color:#FBBF24; margin:4px 0; }
+  .out .s { font-size:12px; color:#CBD5E1; }
+  .cta { display:block; text-align:center; margin-top:14px; background:#0284C7; color:#fff; text-decoration:none; padding:13px; border-radius:12px; font-weight:800; font-size:15px; }
+</style>
+</head>
+<body>
+
+<div style="background:#0F172A;color:#E2E8F0;font-size:13px;padding:10px 16px;text-align:center;border-bottom:1px solid rgba(255,255,255,0.12);line-height:1.5;">
+  <span style="background:#F59E0B;color:#111827;font-weight:700;padding:2px 8px;border-radius:999px;margin-right:8px;">专属改版预览</span>
+  本页面为林深工作室为贵司免费制作的 2026 移动端高转化改版样板（非贵司当前正式站），满意可 ¥599 打包带走全套源码并协助上线 · 联系 <a href="mailto:zid.liu11@gmail.com" style="color:#38BDF8;text-decoration:underline;">zid.liu11@gmail.com</a>
+</div>
+
+<div class="nav">
+  <div class="brand">阳光牙科 Sun Dentistry Dental <span>5775 Victoria Dr · Vancouver</span></div>
+  <a class="tel" href="tel:6043251231">📞 604-325-1231</a>
+</div>
+<main class="wrap">
+  <div>
+    <div class="badge">温东维多利亚街 · 中文牙医团队 · 接受 CDCP 政府牙保</div>
+    <h1>温哥华中文全科牙医诊所，30 秒估算您的保险报销与预约时段</h1>
+    <p class="lead">位于 5775 Victoria Drive，提供国语/粤语/英语贴心服务，涵盖洗牙检查、补牙、根管治疗、种植牙与儿童牙科，全面接受公司商业牙保与加拿大联邦 CDCP 牙科计划。</p>
+    <div class="cards"><div class="c"><b>🦷 接受 CDCP 与主流商保</b><span>诊所直接代为走保险 Direct Billing</span></div><div class="c"><b>👨‍👩‍👧 全家口腔护理</b><span>成人洗牙补牙、儿童涂氟窝沟封闭一站式</span></div><div class="c"><b>✨ 种植牙与美学修复</b><span>透明报价计划，先沟通再治疗</span></div><div class="c"><b>📍 维多利亚街交通便利</b><span>支持微信/邮件快捷预约中文看诊</span></div></div>
+  </div>
+  <section class="calc">
+    <h2>就诊项目与保险自付快速预估</h2>
+    
+    <label>预约看诊项目</label>
+    <select id="srv"><option value="clean" selected>常规洗牙 + 全面口腔检查 + X光</option><option value="fill">补牙 / 蛀牙修复</option><option value="root">根管治疗 / 牙冠修复</option><option value="imp">种植牙 / 隐形矫正初诊评估</option></select>
+    <label>您的牙科保险情况</label>
+    <select id="ins"><option value="0.2" selected>公司商业保险（通常报销 80%）</option><option value="0.0">全额报销 / 100% CDCP 覆盖</option><option value="0.4">CDCP 60% 覆盖档</option><option value="1.0">暂无保险（自费透明价）</option></select>
+    <label>偏好看诊时间</label>
+    <select id="tm"><option>工作日白天</option><option selected>下班后 / 周末优先</option><option>牙痛急诊（越快越好）</option></select>
+    
+    <div class="out">
+      <div style="font-size:12px;color:#94A3B8;" id="oLbl">参考预估（CAD）</div>
+      <div class="n" id="oVal">-</div>
+      <div class="s" id="oSub">-</div>
+    </div>
+    <a class="cta" id="ctaBtn" href="#">一键发送预约意向给 阳光牙科 Sun Dentistry 前台 →</a>
+  </section>
+</main>
+<script>
+    const S={clean:[260,'洗牙与全面检查'],fill:[240,'补牙修复'],root:[950,'根管/牙冠评估'],imp:[150,'种植/矫正初诊评估']};
+    function u(){
+      const s=document.getElementById('srv').value, r=+document.getElementById('ins').value, tm=document.getElementById('tm').value;
+      const oop=Math.round(S[s][0]*r);
+      document.getElementById('oLbl').textContent='参考自付预估（按 BC 牙医费表估算）';
+      document.getElementById('oVal').textContent=oop===0?'$0（保险全覆盖参考）':`约 $${oop} – $${oop+45} CAD`;
+      document.getElementById('oSub').textContent=`支持诊所 Direct Billing 直报保险 · 具体以牙医检查与保单比例为准`;
+      const b=encodeURIComponent(`您好 阳光牙科 Sun Dentistry 诊所团队，我想预约【${S[s][1]}】，偏好时段：${tm}，请协助查看近期中文牙医可约时间。我的姓名与电话：`);
+      document.getElementById('ctaBtn').href=`mailto:sundantistryrichmond@gmail.com?subject=${encodeURIComponent('在线预约看诊 - '+S[s][1])}&body=${b}`;
+    }
+    ['srv','ins','tm'].forEach(i=>document.getElementById(i).addEventListener('change',u)); u();
+    </script>
+</body></html>
