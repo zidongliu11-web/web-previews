@@ -5,18 +5,33 @@
 <meta name="viewport" content="width=device-width,initial-scale=1" />
 <title>林深工作室 · 69 套行业专属高转化交互官网预览库</title>
 <style>
-  body { font-family:"PingFang SC",-apple-system,sans-serif; max-width:960px; margin:40px auto; padding:0 20px; line-height:1.7; color:#0F172A; background:#F8FAFC; }
-  h1 { font-size:28px; font-weight:900; margin-bottom:8px; }
-  .sub { color:#475569; margin-bottom:24px; }
+  body { font-family:"PingFang SC",-apple-system,sans-serif; max-width:980px; margin:32px auto; padding:0 20px 60px; line-height:1.7; color:#0F172A; background:#F8FAFC; }
+  .hero { background:#0F172A; color:#F8FAFC; border-radius:18px; padding:26px 28px; margin-bottom:24px; }
+  .hero h1 { font-size:26px; font-weight:900; margin:0 0 8px; }
+  .hero .sub { color:#CBD5E1; margin:0 0 16px; font-size:14.5px; }
+  .hero a { color:#38BDF8; font-weight:700; }
+  .pills { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:14px; }
+  .pill { background:rgba(255,255,255,0.1); border:1px solid rgba(255,255,255,0.16); color:#F8FAFC; font-size:12.5px; font-weight:700; padding:4px 11px; border-radius:999px; }
+  .filter { width:100%; padding:11px 14px; border-radius:10px; border:1px solid #334155; background:#1E293B; color:#fff; font-size:14px; }
+  .filter::placeholder { color:#94A3B8; }
   h2 { font-size:18px; margin:24px 0 10px; border-left:4px solid #1D4ED8; padding-left:10px; }
   ul { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:10px; list-style:none; padding:0; }
-  li a { display:block; background:#fff; border:1px solid #E2E8F0; border-radius:12px; padding:12px 14px; text-decoration:none; color:#0F172A; font-weight:700; font-size:14px; }
-  li a:hover { border-color:#1D4ED8; color:#1D4ED8; }
+  li a { display:block; background:#fff; border:1px solid #E2E8F0; border-radius:12px; padding:12px 14px; text-decoration:none; color:#0F172A; font-weight:700; font-size:14px; transition:all .15s; }
+  li a:hover { border-color:#1D4ED8; color:#1D4ED8; box-shadow:0 6px 18px rgba(29,78,216,0.08); transform:translateY(-1px); }
 </style>
 </head>
 <body>
-<h1>林深工作室 · 行业专属高转化交互预览库（69 套实测样板）</h1>
-<p class="sub">专为北美华人专业服务机构（地产/贷款/装修/CPA/牙科/搬家/驾校/教育）与跨境外贸制造厂打造的移动端交互估价与获客落地页（¥599–¥699 极速买断源码上线 · 联系 <code>zid.liu11@gmail.com</code> · 总站 <a href="https://zidliu11-ops.github.io/">zidliu11-ops.github.io</a>）</p>
+<div class="hero">
+  <h1>林深工作室 · 行业专属高转化交互预览库（69 套实测样板）</h1>
+  <p class="sub">专为北美华人专业服务机构（贷款/地产/CPA/装修/搬家/移民/牙科/驾校/教育）与跨境外贸制造厂打造的移动端交互估价与获客落地页 · 联系 <a href="mailto:zid.liu11@gmail.com">zid.liu11@gmail.com</a> · 开源总站 <a href="https://zidliu11-ops.github.io/">zidliu11-ops.github.io</a></p>
+  <div class="pills">
+    <span class="pill">✅ 69/69 全站 HTTPS 可交互</span>
+    <span class="pill">⚡ ¥599 ($115 CAD) 源码买断无月费</span>
+    <span class="pill">🚀 1–2 天定制上线 · 满意再付款</span>
+    <span class="pill">🔧 另提供 3D 水晶定制 & n8n 自动化</span>
+  </div>
+  <input id="q" class="filter" type="search" placeholder="快速检索行业或城市（如：贷款、CPA、多伦多、温哥华、装修、搬家、阀门、外贸）..." oninput="const v=this.value.trim().toLowerCase();document.querySelectorAll('li').forEach(li=>{li.style.display=!v||li.textContent.toLowerCase().includes(v)?'':'none';})" />
+</div>
 
 <h2>〇、GTA & 大温华人持牌贷款经纪（房贷额度 + 压力测试计算器）</h2>
 <ul>
