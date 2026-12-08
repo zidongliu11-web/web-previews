@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>周教练 David Zhou | 安省 G1/G2/G 牌学车套餐与路考费用 30 秒试算 (2026 预览版)</title>
+<style>
+  :root { --bg:#F8FAFC; --ink:#0F172A; --red:#DC2626; --muted:#475569; --line:#E2E8F0; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:"PingFang SC",-apple-system,sans-serif; background:var(--bg); color:var(--ink); line-height:1.6; }
+  .nav { max-width:1100px; margin:0 auto; padding:15px 20px; display:flex; justify-content:space-between; align-items:center; background:#fff; border-bottom:1px solid var(--line); }
+  .brand { font-size:20px; font-weight:900; }
+  .brand span { color:var(--red); }
+  .tel { background:var(--red); color:#fff; text-decoration:none; padding:8px 16px; border-radius:999px; font-weight:700; font-size:14px; }
+  .wrap { max-width:1100px; margin:0 auto; padding:40px 20px 60px; display:grid; grid-template-columns:1.05fr 0.95fr; gap:32px; }
+  @media(max-width:860px){ .wrap { grid-template-columns:1fr; } }
+  .tag { display:inline-block; background:#FEE2E2; color:#991B1B; font-size:13px; font-weight:700; padding:6px 14px; border-radius:999px; margin-bottom:14px; }
+  h1 { font-size:clamp(28px,4vw,44px); font-weight:900; line-height:1.18; margin-bottom:14px; }
+  .lead { color:var(--muted); font-size:15px; margin-bottom:22px; }
+  .cards { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+  .c { background:#fff; border:1px solid var(--line); border-radius:14px; padding:14px; }
+  .c b { display:block; font-size:15px; color:var(--red); }
+  .c span { font-size:12px; color:var(--muted); }
+  .calc { background:#fff; border:1px solid var(--line); border-radius:20px; padding:24px; box-shadow:0 20px 45px rgba(15,23,42,0.08); }
+  label { display:block; font-size:13px; font-weight:700; margin:12px 0 5px; }
+  select { width:100%; padding:10px 12px; border:1px solid #CBD5E1; border-radius:10px; font-size:14px; background:#fff; }
+  .out { margin-top:18px; background:#0F172A; color:#fff; border-radius:16px; padding:18px; }
+  .out .n { font-size:32px; font-weight:900; color:#FBBF24; margin:4px 0; }
+  .cta { display:block; text-align:center; margin-top:14px; background:var(--red); color:#fff; text-decoration:none; padding:13px; border-radius:12px; font-weight:800; font-size:15px; }
+</style>
+</head>
+<body>
+
+<div style="background:#0F172A;color:#E2E8F0;font-size:13px;padding:10px 16px;text-align:center;border-bottom:1px solid rgba(255,255,255,0.12);line-height:1.5;">
+  <span style="background:#F59E0B;color:#111827;font-weight:700;padding:2px 8px;border-radius:999px;margin-right:8px;">专属改版预览</span>
+  本页面为林深工作室为贵司免费制作的 2026 移动端高转化改版样板（非正式上线站），满意可 ¥599 打包带走全套源码并协助上线 · 联系 <a href="mailto:zid.liu11@gmail.com" style="color:#38BDF8;text-decoration:underline;">zid.liu11@gmail.com</a>
+</div>
+
+<div class="nav">
+  <div class="brand">周教练 David Zhou <span>周教练 David Zhou GTA</span></div>
+  <a class="tel" href="tel:4166662606">📞 报名热线 416-666-2606</a>
+</div>
+<main class="wrap">
+  <div>
+    <div class="tag">MTO 安省交通部认证全科证书 · 多伦多 / 万锦 / 列治文山 / 密西沙加</div>
+    <h1>安省考驾照 30 秒选课试算，减保险、提早 4 个月考 G2</h1>
+    <p class="lead">专为大多伦多华人新移民与留学生设计的移动端快捷报名预览页：选好当前驾照阶段、练车时长与考场区域，立即看清全科证书优惠与练车预算，一键锁定教练排期。</p>
+    <div class="cards">
+      <div class="c"><b>✓ MTO 认证全科网课</b><span>可缩短 G2 等待期至 8 个月 + 最高省保费</span></div>
+      <div class="c"><b>✓ 中文持牌金牌教练</b><span>一对一上门接送，熟悉各大小镇及 GTA 考场</span></div>
+      <div class="c"><b>✓ 中国驾照翻译认证</b><span>持 2 年以上国内驾照可直接冲刺 G 牌</span></div>
+      <div class="c"><b>✓ 加急路考排期协助</b><span>透明收费、无隐形加价</span></div>
+    </div>
+  </div>
+  <section class="calc">
+    <h2 style="font-size:20px;font-weight:800;margin-bottom:6px;">学车套餐 & 费用快速试算</h2>
+    <label>当前驾照情况</label>
+    <select id="stage">
+      <option value="bde">刚拿 G1 · 报 MTO 全科证书班（网课+10小时练车）</option>
+      <option value="g2">已有基础 · G2 路考冲刺练车 + 考场租车</option>
+      <option value="g">已有 G2 / 国内老司机 · 高速 G 牌路考冲刺</option>
+    </select>
+    <label>额外加练课时（每小时参考按套餐折算）</label>
+    <select id="hrs">
+      <option value="0">无需额外加练（标准套餐）</option>
+      <option value="4" selected>+ 4 小时考前精练（推荐）</option>
+      <option value="8">+ 8 小时零基础强化</option>
+    </select>
+    <label>是否需要考场租车服务</label>
+    <select id="car">
+      <option value="0">暂不含路考租车</option>
+      <option value="180" selected>含 GTA 考场租车 + 考前热身（约 $180）</option>
+      <option value="260">含远郊小镇考场包车接送（约 $260）</option>
+    </select>
+    <div class="out">
+      <div style="font-size:12px;color:#94A3B8;">参考预估费用（CAD · 最终以周教练 David Zhou当月优惠价为准）</div>
+      <div class="n" id="pOut">$980 – $1,120 CAD</div>
+      <div style="font-size:12px;color:#CBD5E1;" id="tipOut">已包含 MTO 官方全科证书注册，减保险更划算</div>
+    </div>
+    <a class="cta" id="ctaBtn" href="mailto:david852001@gmail.com">一键发送我的选课意向 · 查本周教练排期 →</a>
+  </section>
+</main>
+<script>
+const BASE = { bde: [640, "MTO 全科证书（含网课+10小时练车）"], g2: [260, "G2 路考冲刺练车套餐"], g: [280, "高速 G 牌冲刺套餐"] };
+function upd() {
+  const s = document.getElementById('stage').value;
+  const h = parseInt(document.getElementById('hrs').value, 10);
+  const c = parseInt(document.getElementById('car').value, 10);
+  const lo = BASE[s][0] + h * 50 + c;
+  const hi = lo + 120;
+  document.getElementById('pOut').textContent = `$${lo} – $${hi} CAD`;
+  const body = encodeURIComponent(`您好周教练 David Zhou团队，我在线试算了【${BASE[s][1]}】，计划额外加练 ${h} 小时，参考预算约 $${lo}–$${hi} CAD。想咨询最新优惠价和最近可安排练车的中文教练排期，我的电话/微信：`);
+  document.getElementById('ctaBtn').href = `mailto:david852001@gmail.com?subject=${encodeURIComponent('学车报名咨询 - ' + BASE[s][1])}&body=${body}`;
+}
+['stage','hrs','car'].forEach(id => document.getElementById(id).addEventListener('change', upd));
+upd();
+</script>
+</body></html>
